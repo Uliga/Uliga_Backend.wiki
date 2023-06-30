@@ -13,17 +13,15 @@
 
 [API-GUIDE](http://uliga.site/swagger-ui/index.html)
 
-## Features
-구현한 기능들에 대해서 확인하실 수 있습니다.
-
-[구현 기능](https://github.com/Uliga/Uliga_Backend/wiki/Feature)
-
 ## Issue
 프로젝트를 진행하면서 발생했던 이슈들에 대해서 확인하실 수 있습니다.
 
 [Issue](https://github.com/Uliga/Uliga_Backend/wiki/Issue)
 
+## Features
+구현한 기능들에 대해서 확인하실 수 있습니다.
 
+[구현 기능](https://github.com/Uliga/Uliga_Backend/wiki/Feature)
 
 ## Techs
 사용한 기술에 대한 정보를 확인하실 수 있습니다.
