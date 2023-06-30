@@ -9,3 +9,9 @@
 
 ## Issue
 [Issue](https://github.com/Uliga/Uliga_Backend/wiki/Issue)
+
+## Features
+[구현 기능](https://github.com/Uliga/Uliga_Backend/wiki/Feature)
+
+## Techs
+[사용 기술](https://github.com/Uliga/Uliga_Backend/wiki/Techs)
