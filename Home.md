@@ -5,4 +5,4 @@
 [ERD](https://github.com/Uliga/Uliga_Backend/wiki/ERD)
 
 ## API-GUIDE
-[API-GUIDE](https://github.com/Uliga/Uliga_Backend/wiki/API-GUIDE)
+[API-GUIDE](http://uliga.site/swagger-ui/index.html)
