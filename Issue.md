@@ -1,4 +1,4 @@
-## ❗️ Issue 1 : Spring Security + Jwt Token Reissue
+## ⚠️ Issue 1 : Spring Security + Jwt Token Reissue
 
 Spring Security와 Jwt token을 멤버 인증 기능을 구현하던 중, 예외 처리 이슈에 봉착하였습니다.
 
@@ -53,7 +53,7 @@ Spring Security는 인증 과정에서 예외가 발생하면 AuthenticationEntr
 
 해당 이슈는 토큰 만료에 대한 예외 처리를 JwtFiler 단에서 처리하면서 해결할 수 있었습니다. JwtFilter 단에서 토큰 만료 상황에 대한 응답을 정의하니, 서버 내부에서 예기치못한 오류가 발생하여도 서버로 끊임없이 요청을 보내게되는 상황을 해결할 수 있었습니다.
 
-## ❗️ Issue 2: 무중단 배포
+## ⚠️ Issue 2: 무중단 배포
 
 끊김없는 서비스를 위해 무중단 배포를 구현해보던 중 이슈가 발생하였습니다. 일반적인 nginx를 이용한 무중단 배포 플로우는 다음과 같습니다.
 
@@ -150,7 +150,7 @@ docker container prune -f
 
 위와 같은 플로우로 진행할 것을 결정하고 구현을 해본 결과 동시에 서버 컨테이너 2개를 실행하자 메모리 부족으로 ec2가 다운되는 경험을 하였습니다. swapfile 작성을 통한 추가적인 메모리 확보로 해당 이슈를 해결할 수 있었습니다.
 
-## ❗️ Issue 3: Nginx 로드밸런싱 + 무중단 배포
+## ⚠️ Issue 3: Nginx 로드밸런싱 + 무중단 배포
 
 프로젝트가 마무리 될 단계에 서버 부하를 줄이기 위해 nginx용 ec2 1개, spring server를 위한 ec2 1개를 추가해서 nginx 1개에 spring server 2개를 로드밸런싱하던 중 이슈가 발생하였습니다. 
 
