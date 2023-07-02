@@ -1,3 +1,9 @@
+## 📃 Service
+애플리케이션이 제공하는 서비스에 대한 정보를 확인하실 수 있습니다.
+
+[서비스 정보](https://github.com/Uliga/Uliga_Backend/wiki/Service)
+
+
 ## 📃 Project Information
 서버 인프라와 CI/CD 프로세스에 대한 정보를 확인하실 수 있습니다.
 
