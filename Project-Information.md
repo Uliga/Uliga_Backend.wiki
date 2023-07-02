@@ -135,23 +135,23 @@ build:
 
 ### build
 
-* build 작업에서는 application.yml 파일을 생성하고 깃허브 액션 시크릿으로 부터 읽어온 내용을 applcation.yml 파일에 씁니다. 
-* 작성된 application.yml 파일을 포함해서 ./gradlew build 명령어가 실행되며 작성해둔 테스트 코드가 실행되며 jar 파일이 만들어집니다. 
+* build 작업에서는 `application.yml` 파일을 생성하고 깃허브 액션 시크릿으로 부터 읽어온 내용을 `applcation.yml` 파일에 씁니다. 
+* 작성된 `application.yml` 파일을 포함해서 `./gradlew build` 명령어가 실행되며 작성해둔 테스트 코드가 실행되며 jar 파일이 만들어집니다. 
 * 테스트 결과를 깃허브 액션에서 볼 수 있게 테스트 결과를 저장한 다음 docker image를 빌드해서 docker hub에 푸쉬하는 것으로 build 작업은 마무리 됩니다.
 
 ### deploy_was1 & deploy_web1
 
 * build 작업이 종료되면 실행되는 작업들입니다.
-* deploy_was1과 deploy_web1은 병렬적으로 실행됩니다. 
-* deploy_was1과 deploy_web1은 각각 ssh로 was, web 서버 인스턴스로 접근해서 미리 작성해둔 deploy.sh, deploy_was1.sh라는 스크립트를 실행합니다. 
-* deploy.sh, deploy_was1.sh는 각각 무중단 배포를 위해 작성해둔 스크립트입니다.
-    * deploy.sh는 was 서버 인스턴스에서 실행되는 스크립트로 플로우는 아래와 같습니다.
+* `deploy_was1`과 `deploy_web1`은 병렬적으로 실행됩니다. 
+* `deploy_was1`과 `deploy_web1`은 각각 ssh로 was, web 서버 인스턴스로 접근해서 미리 작성해둔 `deploy.sh`, `deploy_was1.sh`라는 스크립트를 실행합니다. 
+* `deploy.sh`, `deploy_was1.sh`는 각각 무중단 배포를 위해 작성해둔 스크립트입니다.
+    * `deploy.sh`는 was 서버 인스턴스에서 실행되는 스크립트로 플로우는 아래와 같습니다.
         * 8081 포트로 pull한 도커 이미지를 실행시킵니다.
         * 8081 포트에 curl 명령어를 이용해 응답 값을 확인합니다.
         * 8081 포트에 서버가 올라온 것이 확인되면, 8080 포트에 실행중인 도커 컨테이너를 kill 합니다.
         * 8080 포트로 새로 pull한 도커 이미지를 실행시킵니디ㅏ.
         * 8080 포트에 마찬가지로 curl 명령어를 이용해 응답 값을 확인하다가 실행중인 것이 확인되면 8081 포트에 실행중인 컨테이너를 kill 합니다.
-    * deploy_was1.sh는 web 서버 인스턴스에서 was1 서버의 무중단 배포를 위한 스크립트로 플로우는 아래와 같습니다.
+    * `deploy_was1.sh`는 web 서버 인스턴스에서 was1 서버의 무중단 배포를 위한 스크립트로 플로우는 아래와 같습니다.
         * was1 서버의 8081 포트로 지속적으로 curl 명령어를 통해 서버가 올라온 것을 확인합니다.
         * 서버가 올라온 것이 확인되면 nginx가 바라보는 was1의 포트를 8081로 변경합니다.
         * nginx를 재시작하고, was1 서버의 8080 포트로 지속적으로 curl 명령어를 통해 서버가 올라온 것을 확인합니다.
@@ -159,7 +159,7 @@ build:
 
 ### deploy_was2 & deploy_web2
 
-* deploy_was1, deploy_web1 작업이 종료되면 실행되는 작업들입니다.
+* `deploy_was1`, `deploy_web1` 작업이 종료되면 실행되는 작업들입니다.
 * 마찬가지로 병렬적으로 실행되고, 실행되는 작업 내용은 was2에 대하여 위와 같은 작업을 수행합니다. 
 
 총 실행된 작업들은 아래와 같습니다.
