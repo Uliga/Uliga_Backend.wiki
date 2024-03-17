@@ -19,11 +19,6 @@
 
 [API-GUIDE](http://uliga.site/swagger-ui/index.html)
 
-## 📃 Issue
-프로젝트를 진행하면서 발생했던 이슈들에 대해서 확인하실 수 있습니다.
-
-[Issue](https://github.com/Uliga/Uliga_Backend/wiki/Issue)
-
 ## 📃 Features
 구현한 기능들에 대해서 확인하실 수 있습니다.
 
